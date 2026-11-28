@@ -16,6 +16,50 @@
 		)
 		(uuid "ede53dc2-7f6b-4b1c-b99f-10e575ac7ca2")
 	)
+	(hierarchical_label "MOSI"
+		(shape input)
+		(at 64.77 115.57 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3503fafd-84c4-4f28-a3c2-8bb001cd0fc9")
+	)
+	(hierarchical_label "CLK"
+		(shape input)
+		(at 64.77 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "574baa68-f8c7-428d-bad2-d0c1539d3a9f")
+	)
+	(hierarchical_label "MISO"
+		(shape input)
+		(at 64.77 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ab4ae366-feda-46a7-8c5d-a8c80d28f873")
+	)
+	(hierarchical_label "CS"
+		(shape input)
+		(at 64.77 113.03 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "da00cabc-b370-46e0-8f78-0e831bd4553f")
+	)
 	(sheet
 		(at 190.5 38.1)
 		(size 40.64 44.45)
