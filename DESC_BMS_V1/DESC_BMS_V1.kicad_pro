@@ -428,7 +428,7 @@
         "uuid": "013b2d1e-4ebf-48e6-bf3a-23c25565292a"
       }
     ],
-    "used_designators": "TH2,TP2-4,#PWR2,#PWR13,#PWR34,#PWR42,#PWR50-61,C32-34,C36,C47-64,JP2,JP4,JP7-8,JP11-12,JP15-16,JP19-20,JP23-24,JP27,J2,J5-6,J10-14,R7-16,R32,R34,R36,R38,R40,R42,R44,R46,R48,R50,R52,R54,R56,R58,R60,R62,R64,R66,R68,R70,R72,R74,R76,R78,R82,U2,Q1-5,D1-2,L1",
+    "used_designators": "J2,J7,R34,R78,R82-83,D2,TP4",
     "variants": []
   },
   "sheets": [
@@ -455,10 +455,6 @@
     [
       "18043844-e050-4ed3-9050-6e654bc4582e",
       "USB"
-    ],
-    [
-      "817ffdc7-6e01-45a5-9686-ba56182888c5",
-      "Charge-Discharge"
     ]
   ],
   "text_variables": {},

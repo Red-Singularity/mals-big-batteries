@@ -2047,7 +2047,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 170.942 73.66 90)
 			(hide yes)
 			(show_name no)
@@ -2128,7 +2128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 203.2 62.738 90)
 			(hide yes)
 			(show_name no)
@@ -2209,7 +2209,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 192.278 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -2267,9 +2267,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4fe9d550-15e4-43f8-9496-95421dbecdf5")
+		(uuid "509c2b67-efb9-4062-9cf1-5d73b3bd359f")
 		(property "Reference" "D2"
-			(at 159.512 72.39 90)
+			(at 159.258 72.644 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2279,8 +2279,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D_Schottky"
-			(at 151.892 75.946 90)
+		(property "Value" "STPS1H100A"
+			(at 151.384 76.962 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2290,7 +2290,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SMA"
 			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2301,7 +2301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.st.com/content/ccc/resource/technical/document/datasheet/e8/3c/6a/07/72/b0/40/88/CD00001304.pdf/files/CD00001304.pdf/jcr:content/translations/en.CD00001304.pdf"
 			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2312,7 +2312,7 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "Diode 100 V 1A Surface Mount DO-214AC (SMA)"
 			(at 163.83 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2324,10 +2324,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c3df85c2-021e-48ca-9788-3193e8838d7e")
+			(uuid "57e15480-1bb3-4133-96c2-1120eb6910f9")
 		)
 		(pin "2"
-			(uuid "6bebfea8-b467-4145-ad81-bb8a66af40f6")
+			(uuid "112cebda-2be0-4174-9f78-c4671a92ba7a")
 		)
 		(instances
 			(project "DESC_BMS_V1"
@@ -2684,7 +2684,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 123.19 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2766,7 +2766,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 198.12 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2926,7 +2926,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 158.75 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3184,7 +3184,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric_Pad1.33x2.70mm_HandSolder"
 			(at 115.57 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3266,7 +3266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 190.5 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3425,7 +3425,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 131.572 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -3585,7 +3585,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 180.34 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3666,7 +3666,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 131.572 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -3747,7 +3747,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 170.942 64.77 90)
 			(hide yes)
 			(show_name no)
