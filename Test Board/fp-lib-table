@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "MalsLib") (type "KiCad") (uri "C:/Users/User/Documents/Github/mals-big-batteries/MalsLib.pretty") (options "") (descr ""))
+)
