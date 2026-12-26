@@ -1073,6 +1073,17 @@
 		)
 		(uuid "99f506a0-39ad-43d1-b58e-cfad10d93793")
 	)
+	(text "TODO: Fix symbol. 12 and 13 swapped?"
+		(exclude_from_sim no)
+		(at 147.32 56.896 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "aaa1a01a-c84e-4e29-b077-9267005b5b0d")
+	)
 	(junction
 		(at 132.08 92.71)
 		(diameter 0)

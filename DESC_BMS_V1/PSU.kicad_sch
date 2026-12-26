@@ -1118,6 +1118,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "TODO: fix symbol. pin 1 repeat"
+		(exclude_from_sim no)
+		(at 148.336 47.752 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 0 0 1)
+			)
+		)
+		(uuid "4a0aa7e7-f3cc-42ab-821f-dfe1b97e22e5")
+	)
 	(text "L = 339uH"
 		(exclude_from_sim no)
 		(at 160.528 88.646 0)
