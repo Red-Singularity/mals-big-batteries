@@ -716,24 +716,6 @@
 						(type background)
 					)
 				)
-				(pin power_in line
-					(at -8.89 6.35 0)
-					(length 2.54)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin input line
 					(at 8.89 -5.08 180)
 					(length 2.54)
@@ -763,6 +745,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 6.35 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1117,17 +1117,6 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(text "TODO: fix symbol. pin 1 repeat"
-		(exclude_from_sim no)
-		(at 148.336 47.752 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "4a0aa7e7-f3cc-42ab-821f-dfe1b97e22e5")
 	)
 	(text "L = 339uH"
 		(exclude_from_sim no)
@@ -3146,7 +3135,7 @@
 		(pin "8"
 			(uuid "e98a2bd1-2971-4943-89a0-0304bbee8e70")
 		)
-		(pin "1"
+		(pin "3"
 			(uuid "d54ecf6b-ad7b-4170-ad15-a3abec492f45")
 		)
 		(pin "5"

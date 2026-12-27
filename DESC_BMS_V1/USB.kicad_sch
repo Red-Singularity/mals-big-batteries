@@ -1073,17 +1073,6 @@
 		)
 		(uuid "99f506a0-39ad-43d1-b58e-cfad10d93793")
 	)
-	(text "TODO: Fix symbol. 12 and 13 swapped?"
-		(exclude_from_sim no)
-		(at 147.32 56.896 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-		)
-		(uuid "aaa1a01a-c84e-4e29-b077-9267005b5b0d")
-	)
 	(junction
 		(at 132.08 92.71)
 		(diameter 0)
@@ -2251,83 +2240,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 173.99 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "521f82e2-8760-440b-9cb8-ad8f5cc9fe5a")
-		(property "Reference" "#PWR016"
-			(at 173.99 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.038 53.594 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 173.99 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 173.99 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f5f70ebc-9179-405e-9eff-211d6813f30f")
-		)
-		(instances
-			(project "DESC_BMS_V1"
-				(path "/013b2d1e-4ebf-48e6-bf3a-23c25565292a/18043844-e050-4ed3-9050-6e654bc4582e"
-					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 175.26 85.09 270)
 		(unit 1)
@@ -3315,6 +3227,83 @@
 			(project "DESC_BMS_V1"
 				(path "/013b2d1e-4ebf-48e6-bf3a-23c25565292a/18043844-e050-4ed3-9050-6e654bc4582e"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 173.99 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d3c5aca5-9c8a-463d-8260-98ded43f9f56")
+		(property "Reference" "#PWR062"
+			(at 173.99 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ISO_GND"
+			(at 173.99 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 173.99 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a45180e7-419d-4ecd-a696-fb634bbb37bd")
+		)
+		(instances
+			(project "DESC_BMS_V1"
+				(path "/013b2d1e-4ebf-48e6-bf3a-23c25565292a/18043844-e050-4ed3-9050-6e654bc4582e"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
