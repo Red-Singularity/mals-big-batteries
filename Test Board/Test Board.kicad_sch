@@ -6779,6 +6779,17 @@
 				)
 			)
 		)
+		(property "PN" "2223-TB0014-500-02GR-ND"
+			(at 243.84 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e09df102-24c8-4857-a924-4eb69ff1c233")
 		)
@@ -9326,7 +9337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
+		(property "Datasheet" "https://calchip.com/wp-content/uploads/2025/05/GMC-Series-3.pdf"
 			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9348,7 +9359,7 @@
 				)
 			)
 		)
-		(property "PN" "490-18214-2-ND"
+		(property "PN" "4713-GMC10X5R106M25NTTR-ND"
 			(at 207.01 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10434,7 +10445,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8942/490_Chip_Multilayer_CAT2021_MLCC.pdf"
+		(property "Datasheet" "https://calchip.com/wp-content/uploads/2025/05/GMC-Series-3.pdf"
 			(at 125.73 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10467,7 @@
 				)
 			)
 		)
-		(property "PN" "490-18214-2-ND"
+		(property "PN" "4713-GMC10X5R106M25NTTR-ND"
 			(at 125.73 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -12666,7 +12677,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "RED LED"
 			(at 165.4175 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
