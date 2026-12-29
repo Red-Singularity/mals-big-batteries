@@ -60,7 +60,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|46870000|22800000|866a2cc3-d975-4997-ba5d-3d2fa2c9e38d|c73c2f70-699e-4901-8b33-cdecb8400cd5",
+          ""
+        ],
+        [
+          "silk_overlap|27900000|95410000|47f2001a-b108-4e18-b61a-7f3da201f058|c387ef4e-6f72-4693-9b73-0ffaa9c54c29",
+          ""
+        ],
+        [
+          "text_thickness|41800000|29700000|0661786e-7d8c-448a-a0c0-7dcc03fed9e4|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "text_thickness|58900000|59500000|ebbc32dc-7649-4ebf-8ff2-1b2d7a5a928b|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -577,7 +594,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "GERBS/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -725,7 +742,7 @@
         "uuid": "a44488dd-be11-4dcd-91d5-ee484dd69903"
       }
     ],
-    "used_designators": "Q1-2,R1,R14,R24-25,U5,D3,#PWR3,#PWR35,#PWR37-38",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
