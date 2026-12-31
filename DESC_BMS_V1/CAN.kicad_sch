@@ -1360,7 +1360,7 @@
 		(at 166.37 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ee9a7caa-036b-4de0-bc5f-79601fba887d")
+		(uuid "ed1024f7-4e61-42f3-8112-df1520b58bdc")
 	)
 	(junction
 		(at 130.81 49.53)
@@ -1470,16 +1470,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 58.42) (xy 166.37 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47079780-4f73-43ca-a263-23d6a4985f83")
-	)
-	(wire
-		(pts
 			(xy 163.83 110.49) (xy 161.29 110.49)
 		)
 		(stroke
@@ -1490,16 +1480,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 60.96) (xy 166.37 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57a26234-1ccb-41a8-8d1c-f1d52a52d2dd")
-	)
-	(wire
-		(pts
 			(xy 111.76 97.79) (xy 135.89 97.79)
 		)
 		(stroke
@@ -1507,6 +1487,16 @@
 			(type default)
 		)
 		(uuid "61b9e959-f452-42e0-8741-264aa4ba333c")
+	)
+	(wire
+		(pts
+			(xy 166.37 59.69) (xy 166.37 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7afd855d-aa1d-4dbe-8ef0-0f4afa7394ad")
 	)
 	(wire
 		(pts
@@ -1670,6 +1660,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 58.42) (xy 166.37 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e26b48eb-e089-4a04-88bb-8ae973c06052")
+	)
+	(wire
+		(pts
 			(xy 143.51 82.55) (xy 143.51 87.63)
 		)
 		(stroke
@@ -1741,6 +1741,142 @@
 			(justify left)
 		)
 		(uuid "abe7481f-6686-44da-92db-f4164f12a717")
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 166.37 59.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "15a882ce-f71b-4484-a675-d679630a6cef")
+		(property "Net Class" "ISO_Comms"
+			(at 169.672 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 132.08 62.23 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 166.37 49.53 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7fa4b8fe-7f04-446b-a6ba-efdd9c2f1ae6")
+		(property "Net Class" "ISO_Comms"
+			(at 169.672 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 132.08 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 186.69 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8efdf82f-efb0-4b16-87ef-074c962d0607")
+		(property "Net Class" "ISO_Comms"
+			(at 192.278 109.728 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Component Class" ""
+			(at 184.15 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 186.69 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7b18c51-bdfc-4951-b116-af3ca9a2d8f4")
+		(property "Net Class" "ISO_Comms"
+			(at 182.372 93.218 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 189.23 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:R")
