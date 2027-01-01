@@ -9,3 +9,9 @@
   (condition "A.NetClass == 'ISO_Comms' && B.NetClass != 'ISO_Comms'")
 )
 
+(rule "ISO_Comms to Mounting Holes"
+  (constraint clearance (min 0.2 mm))
+  (condition "A.NetClass == 'ISO_Comms' && B.NetName == 'unconnected-(H2-Pad1)'")
+)
+
+
